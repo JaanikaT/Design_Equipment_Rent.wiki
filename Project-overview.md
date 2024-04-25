@@ -43,6 +43,12 @@ Newer design layout scheme.
  
 ### 25.04 - Day 2
 Documentation  
-Search for good barcode scanner. Quacgga, didn't work correctly.  
-Designing with Figma
+Search for good barcode scanner code. Quacgga, didn't work correctly. Using code by Andrus, after realizing it works currently only on Android phones.   
+More analysis and going in depth with layout and interaction for different pages. Designing it in Figma.  
+Divided pages and started coding HTML/Tailwind pages based on Figma design.  
+Added new database table for renting history.  
+Kert set up ASP.NET and helped everyone to install dotnet, teached how to run it and see pages, which had been designed with Tailwind in .cshtml file.  
+Finished design, tomorrow will do back-end and database part. 
+
+### 26.04 - Day 3, Final Day
 
